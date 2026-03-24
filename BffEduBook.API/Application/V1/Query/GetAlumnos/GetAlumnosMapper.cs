@@ -8,6 +8,7 @@ namespace BffEduBook.API.Application.V1.Query.GetAlumnos
         public static GetAlumnosResponse MapToGetAlumnosResponse(IList<AlumnoDTO> dataRepository) {
 
 
+
             return new GetAlumnosResponse {
                 Alumnos = dataRepository.Select(a => 
                     new Alumno {
